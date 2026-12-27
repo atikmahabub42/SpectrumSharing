@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and the dataset below."
+title: "Forecast and Share: code for lightweight occupancy prediction (GEM) and adaptive spectrum sharing (TIDE)"
+authors:
+  - family-names: Mahabub
+    given-names: Atik
+    affiliation: "Institut National de la Recherche Scientifique (INRS-EMT), Montreal, QC, Canada"
+  - family-names: Djerafi
+    given-names: Tarek
+    affiliation: "Institut National de la Recherche Scientifique (INRS-EMT), Montreal, QC, Canada"
+  - family-names: Vakili
+    given-names: Shervin
+    affiliation: "Institut National de la Recherche Scientifique (INRS-EMT), Montreal, QC, Canada"
+license: MIT
+repository-code: "https://github.com/atikmahabub42/SpectrumSharing"
+keywords:
+  - dynamic spectrum sharing
+  - spectrum occupancy forecasting
+  - model-based deep learning
+  - uncertainty modeling
+  - resource allocation
+  - real-world RF measurements
+preferred-citation:
+  type: conference-paper
+  title: "Forecast and Share: Lightweight Occupancy Prediction and Adaptive Spectrum Sharing on Real-World RF Measurements"
+  authors:
+    - family-names: Mahabub
+      given-names: Atik
+    - family-names: Djerafi
+      given-names: Tarek
+    - family-names: Vakili
+      given-names: Shervin
+  collection-title: "IEEE International Symposium on Dynamic Spectrum Access Networks (DySPAN) 2027 (submitted)"
+  year: 2026
+references:
+  - type: dataset
+    title: "A Real-World Multi-Band RF Dataset from a Mass Gathering Event: Spectrum Analysis Framework"
+    authors:
+      - family-names: Mahabub
+        given-names: Atik
+      - family-names: Vakili
+        given-names: Shervin
+    publisher:
+      name: IEEE DataPort
+    doi: 10.21227/f2rv-ms26
+    year: 2026

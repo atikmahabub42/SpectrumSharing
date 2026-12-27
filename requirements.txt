@@ -1,0 +1,5 @@
+# Install PyTorch first for your platform / CUDA version: https://pytorch.org/get-started/locally/
+torch>=2.1
+numpy>=1.24
+matplotlib>=3.7     # tables and figures (the experiments run without it)
+h5py>=3.8           # only needed when the data are given as the exported .h5 file
